@@ -15,17 +15,16 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Language strings for PLUGINTYPE_PLUGINNAME
+ * English language strings for layout_sectionnavigation.
  *
- * VERIFY: rename this file to match $plugin->component from version.php
- * (e.g. lang/en/local_servicemanager.php), and fill in @author.
- *
- * @package    PLUGINTYPE_PLUGINNAME
- * @copyright  YEAR YOUR ORGANISATION
- * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @package    layout_sectionnavigation
+ * @copyright  2026 Didactika.org
+ * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
 defined('MOODLE_INTERNAL') || die();
 
-// Mandatory: moodle-plugin-ci validate fails without a pluginname string.
-$string['pluginname'] = 'PLUGINTYPE_PLUGINNAME'; // VERIFY: replace before first commit.
+$string['layout/sectionnavigation:use'] = 'Select the section navigation course view';
+$string['plugindescription'] = 'Displays courses one section at a time with header navigation controls and course index completion indicators.';
+$string['pluginname'] = 'Section navigation view';
+$string['privacy:metadata'] = 'The Section navigation view plugin does not store any personal data.';

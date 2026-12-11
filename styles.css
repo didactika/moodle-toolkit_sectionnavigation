@@ -1,0 +1,161 @@
+/* stylelint-disable declaration-no-important */
+
+.section_navigation_view .courseindex-section-title .courseindex-link {
+    pointer-events: auto;
+    cursor: default;
+}
+
+.section_navigation_view .backlink {
+    display: none;
+}
+
+.section_navigation_view #page {
+    align-items: center;
+}
+
+.section_navigation_view #page #topofscroll {
+    margin: 0;
+    min-height: calc(100vh - 90px);
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 0;
+}
+
+.section_navigation_view .section-navigation.navigationtitle {
+    display: none !important;
+}
+
+.section_navigation_view #courseindex-content .courseindex .courseindex-section [data-toggle="collapse"] {
+    display: none;
+}
+
+.section_navigation_view #courseindex-content .courseindex .courseindex-section .delegated-section [data-toggle="collapse"] {
+    display: block;
+}
+
+.section_navigation_view .courseindex-item-content.show,
+.section_navigation_view .courseindex-item-content.collapsing {
+    display: block !important;
+}
+
+.section_navigation_view #page-content {
+    margin-top: 0 !important;
+}
+
+.section_navigation_view #page-content #region-main-box {
+    height: 100%;
+}
+
+.section_navigation_view #page-content #region-main-box section#region-main {
+    height: 100%;
+}
+
+.section_navigation_view #page-content #region-main-box section#region-main [role="main"] {
+    height: 80%;
+}
+
+.section_navigation_view #page-content [data-for="course_sectionlist"] li.section {
+    border-bottom: 0;
+}
+
+.section_navigation_view #page-content [data-for="course_sectionlist"] li.section div.content ul.section
+li[data-for="cmitem"]:last-child {
+    border-bottom: 0;
+}
+
+.section_navigation_view .collapseall {
+    display: none !important;
+}
+
+.section_navigation_view .expandall {
+    display: none !important;
+}
+
+.section_navigation_view .course-content ul.toolkit {
+    padding-left: 0;
+}
+
+.section_navigation_view .activity .activity-item {
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.section_navigation_view .activity .activity-item .automatic-completion-conditions span.badge i {
+    font-weight: 400 !important;
+}
+
+.section_navigation_view .activity .activity-item .automatic-completion-conditions span.badge strong {
+    font-weight: 400 !important;
+}
+
+.section_navigation_view .activity .activity-item .automatic-completion-conditions span.badge span {
+    font-weight: 400 !important;
+}
+
+.section_navigation_view .activity .activity-item .activityname .instancename {
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.4px;
+}
+
+.section_navigation_view .activity .activity-item .activity-grid .activity-name-area {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: 100% !important;
+}
+
+.section_navigation_view .activity .activity-item .activity-name-area .activitytitle,
+.section_navigation_view .activity .activity-item .activity-name-area .activityname,
+.section_navigation_view .activity .activity-item .activity-name-area .aalink {
+    width: 100% !important;
+    display: block !important;
+    align-self: stretch !important;
+}
+
+.section_navigation_view .activity .activity-item .activity-name-area .instancename {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    word-break: break-word !important;
+    overflow-wrap: anywhere !important;
+    white-space: normal !important;
+    line-height: 1.3;
+    padding-right: 10px;
+}
+
+.section_navigation_view .activity .activity-item .activity-name-area .instancename .accesshide {
+    display: none !important;
+}
+
+.section_navigation_view .activity .activity-item .welcome-section {
+    color: var(--gray-dark);
+}
+
+.section_navigation_view .activity .activity-item .welcome-section .title {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.section_navigation_view .activity .activity-item .welcome-section .subtitle {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.section_navigation_view .activity-dates {
+    display: none !important;
+}
+
+.section_navigation_view .completion_index {
+    display: none;
+}
+
+body.section_navigation_view.path-course .completion_index {
+    display: flex !important;
+}
+
+body.section_navigation_view.path-course .courseindex-item-content {
+    display: none;
+}
